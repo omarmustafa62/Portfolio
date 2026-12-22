@@ -38,8 +38,8 @@ export const projects: Project[] = [
   {
     id: 2,
     title: "What's For Dinner",
-    description: 'A recipe discovery app that fetches meals from a REST API and shows their details, ingredients, and cooking instructions.',
-    tech: ['JavaScript', 'REST API', 'CSS'],
+    description: 'A recipe discovery app built on a preloaded collection of meals, showing recipe details, ingredients, cooking steps, prep and cook times.',
+    tech: ['JavaScript', 'HTML', 'CSS'],
     image: '/images/projects/whats-for-dinner.jpg',
     repoUrl: 'https://github.com/omarmustafa62/Whats-For-Dinner-Recipe-App',
     liveUrl: '',
