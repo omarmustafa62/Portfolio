@@ -28,6 +28,15 @@ export interface Project {
 export const projects: Project[] = [
   {
     id: 1,
+    title: 'Flux Social App',
+    description: 'A social app with sign-up and login, image posts, comments, likes and profiles, built on a REST API with JWT authentication.',
+    tech: ['React', 'TypeScript', 'Tailwind', 'TanStack Query'],
+    image: '/images/projects/social-media-app.jpg',
+    repoUrl: 'https://github.com/omarmustafa62/Social-Media-App',
+    liveUrl: 'https://social-media-app-fawn-ten.vercel.app',
+  },
+  {
+    id: 2,
     title: 'Contact Hub',
     description: 'A contact manager with CRUD, search, favorites, emergency contacts, and persistent Local Storage data.',
     tech: ['JavaScript', 'HTML', 'CSS', 'Local Storage'],
@@ -36,7 +45,7 @@ export const projects: Project[] = [
     liveUrl: '',
   },
   {
-    id: 2,
+    id: 3,
     title: "What's For Dinner",
     description: 'A recipe discovery app built on a preloaded collection of meals, showing recipe details, ingredients, cooking steps, prep and cook times.',
     tech: ['JavaScript', 'HTML', 'CSS'],
@@ -45,7 +54,7 @@ export const projects: Project[] = [
     liveUrl: '',
   },
   {
-    id: 3,
+    id: 4,
     title: 'NutriPlan',
     description: 'A starter UI for food, nutrition and fitness planning, with meal discovery and food logging planned.',
     tech: ['JavaScript', 'CSS', 'HTML'],
@@ -54,7 +63,7 @@ export const projects: Project[] = [
     liveUrl: '',
   },
   {
-    id: 4,
+    id: 5,
     title: 'Muddabir Finance Dashboard',
     description: 'An Arabic personal finance dashboard with an RTL layout and responsive design.',
     tech: ['HTML', 'CSS', 'RTL'],
@@ -63,7 +72,7 @@ export const projects: Project[] = [
     liveUrl: '',
   },
   {
-    id: 5,
+    id: 6,
     title: 'Cosmos Space Dashboard',
     description: 'A space-themed dashboard that displays external API data with asynchronous JavaScript and interactive UI elements.',
     tech: ['HTML', 'JavaScript', 'APIs'],
@@ -72,7 +81,7 @@ export const projects: Project[] = [
     liveUrl: '',
   },
   {
-    id: 6,
+    id: 7,
     title: 'EliteHomes',
     description: 'A real estate website for browsing property listings, locations and services through a responsive interface.',
     tech: ['HTML', 'CSS'],
@@ -81,21 +90,12 @@ export const projects: Project[] = [
     liveUrl: '',
   },
   {
-    id: 7,
+    id: 8,
     title: 'GameArena',
     description: 'A responsive gaming and esports site for exploring games, tournaments and teams.',
     tech: ['HTML', 'CSS'],
     image: '/images/projects/gamearena.jpg',
     repoUrl: 'https://github.com/omarmustafa62/GameArena-Gaming-Website',
-    liveUrl: '',
-  },
-  {
-    id: 8,
-    title: 'React project in progress',
-    description: 'A new React project is on the way. This card goes live as soon as the repository is public.',
-    tech: ['React'],
-    image: '',
-    repoUrl: '',
     liveUrl: '',
   },
   {
